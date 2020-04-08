@@ -1,4 +1,4 @@
 Welcome to the food-rocket wiki!
 
-### 전략 패턴 적용 전후 비교
+### 결제코드에 전략패턴 적용해보기
 https://seohoon-dev.tistory.com/1
