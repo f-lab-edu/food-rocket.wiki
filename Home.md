@@ -1,4 +1,4 @@
-# Food Rocket
+## Food Rocket
 푸드로켓은 배달의 민족을 모티브한 음식 주문 어플리케이션입니다.   
 백엔드에 집중하기 위해서 프론트엔드는 카카오 오븐([food-rocket](https://ovenapp.io/view/wQVIyfiQZ36Ha7ocB2ao9LFWaVcaWcjS/Z6nh4))을 사용하여 푸드로켓 화면을 구성했습니다.   
 구성한 화면을 바탕으로 필요한 기능들을 정의했고 각 기능들은 이슈를 생성해서 관리했습니다.   
