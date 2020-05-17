@@ -11,6 +11,3 @@
 * 메뉴(목록 조회, 추가, 수정, 삭제)
 * 장바구니
 * 주문 및 결제
-
-## ERD
-![erd](https://user-images.githubusercontent.com/25922366/82138646-f8fd8980-985c-11ea-9894-50f22cd3a7aa.png)
